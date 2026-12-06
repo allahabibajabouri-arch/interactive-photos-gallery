@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Interactive Photo Gallery</h1>
+        <p>Explore beautiful landscapes using your mouse or keyboard.</p>
+    </header>
+
+    <main>
+
+        <div id="image" role="status" aria-live="polite">
+            Hover over or focus on an image below to display it here.
+        </div>
+
+        <h2>Photo Collection</h2>
+
+        <div class="gallery">
+
+            <figure>
+                <img src="images/image1.jpg"
+                     alt="Snowy mountains under a beautiful blue sky"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+            <figure>
+                <img src="images/image2.jpg"
+                     alt="Beautiful tropical beach with clear blue water"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+            <figure>
+                <img src="images/image3.jpg"
+                     alt="Green forest surrounded by tall trees"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+            <figure>
+                <img src="images/image4.jpg"
+                     alt="Golden sand dunes in a large desert"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+            <figure>
+                <img src="images/image5.jpg"
+                     alt="Peaceful lake surrounded by green mountains"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+            <figure>
+                <img src="images/image6.jpg"
+                     alt="Beautiful waterfall flowing over rocky cliffs"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Interactive Photo Gallery - Final Project</p>
+    </footer>
+
+</body>
+</html>
